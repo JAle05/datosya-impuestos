@@ -6,6 +6,7 @@
 
 - **Servidor MCP:** `https://dn2xnprmu77be.cloudfront.net/impuestos/mcp` (Streamable HTTP)
 - **Calculadora web gratuita:** https://dn2xnprmu77be.cloudfront.net/impuestos
+- **Registro oficial de MCP:** `io.github.JAle05/datosya-impuestos`
 - **Más datos de DatosYa:** [zonas de bajas emisiones](https://github.com/JAle05/datosya-zbe)
 
 Este repositorio contiene la documentación y la ficha del servidor ([server.json](server.json)), no su código fuente.
