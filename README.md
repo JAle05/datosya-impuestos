@@ -4,8 +4,8 @@
 
 *MCP server for Spain's regional taxes: inheritance, gifts and home purchase. [English below](#english).*
 
-- **Servidor MCP:** `https://dn2xnprmu77be.cloudfront.net/impuestos/mcp` (Streamable HTTP)
-- **Calculadora web gratuita:** https://dn2xnprmu77be.cloudfront.net/impuestos
+- **Servidor MCP:** `https://datosya.criter-ia.es/impuestos/mcp` (Streamable HTTP)
+- **Calculadora web gratuita:** https://datosya.criter-ia.es/impuestos
 - **Registro oficial de MCP:** `io.github.JAle05/datosya-impuestos`
 - **Más datos de DatosYa:** [zonas de bajas emisiones](https://github.com/JAle05/datosya-zbe)
 
@@ -18,13 +18,13 @@ En un asistente que admita conectores MCP remotos, añade uno personalizado:
 | Campo | Valor |
 |---|---|
 | Nombre | DatosYa Impuestos |
-| URL | `https://dn2xnprmu77be.cloudfront.net/impuestos/mcp` |
+| URL | `https://datosya.criter-ia.es/impuestos/mcp` |
 | Inicio de sesión | Ninguno |
 
 En Claude Code:
 
 ```bash
-claude mcp add --transport http datosya-impuestos https://dn2xnprmu77be.cloudfront.net/impuestos/mcp
+claude mcp add --transport http datosya-impuestos https://datosya.criter-ia.es/impuestos/mcp
 ```
 
 Después pregunta, por ejemplo: *«¿Qué bonificación tienen los hijos en sucesiones en Madrid?»* o *«¿Qué ITP se paga en Galicia?»*
@@ -63,7 +63,7 @@ Hace falta un cliente compatible con x402 y una cartera con USDC en Base. Las he
 
 ## English
 
-Remote MCP server with Spain's 2026 regional rules for inheritance tax, gift tax and home-purchase taxes. Add `https://dn2xnprmu77be.cloudfront.net/impuestos/mcp` as a custom connector; no sign-up.
+Remote MCP server with Spain's 2026 regional rules for inheritance tax, gift tax and home-purchase taxes. Add `https://datosya.criter-ia.es/impuestos/mcp` as a custom connector; no sign-up.
 
 - **Free:** `listar_comunidades` (list regions), `reglas_comunidad` (rules for a region).
 - **Paid per call with x402 (USDC on Base):** `calcular_herencia` (inheritance tax, $0.05), `calcular_donacion` (gift tax, $0.05), `calcular_compra_vivienda` (home-purchase taxes, $0.02).
