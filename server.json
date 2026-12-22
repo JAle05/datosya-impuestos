@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JAle05/datosya-impuestos",
   "title": "DatosYa Impuestos",
-  "description": "Spain regional taxes 2026: inheritance, gift and home-purchase tax rules and calculations",
-  "version": "1.0.1",
+  "description": "Spain taxes 2026: inheritance (multi-heir, PDF report), gift, home purchase and municipal plusvalía",
+  "version": "1.1.0",
   "websiteUrl": "https://datosya.criter-ia.es/impuestos",
   "remotes": [
     {
